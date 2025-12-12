@@ -13,8 +13,8 @@ SEED = 42
 INPUT_WINDOW = 168   # how many past hours you look at -- 168 hrs (1 week) -Only PatchTST
 OUTPUT_WINDOW = 24   # how many future hours you predict (next day/predict next 24 hrs)
 BATCH_SIZE = 64
-NUM_EPOCHS_RNN = 20        
-NUM_EPOCHS_PATCH = 20     
+NUM_EPOCHS_RNN = 200        
+NUM_EPOCHS_PATCH = 200     
 LEARNING_RATE_RNN = 5e-4
 LEARNING_RATE_PATCH = 1e-4
 
